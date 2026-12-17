@@ -1,26 +1,22 @@
-# Hi, I'm José Sousa 👋
+### José Sousa · Software engineer in computer vision & distributed systems
 
-M.Sc. Computer Engineering student at **FEUP** (University of Porto), focused on **computer vision**, **distributed systems** and **full-stack engineering**.
+M.Sc. Computer Engineering student at FEUP (Porto) · 18.6/20 · **Open to software engineering internships and roles**  
+📫 2409jmsousa@gmail.com · 📍 Porto, Portugal
 
-- 🔬 Research Intern at **INESC TEC** (Summer 2026): fine-tuned YOLOv8x for football broadcast analysis (0.88 mAP@0.5, 99.4% on players) and built the full-stack analysis platform around it
-- 🏢 Previously interned at **Altice Labs**: built a Go/React tool that manages JIRA projects across two instances
-- 🎓 Open-source contributor at [NIAEFEUP](https://github.com/NIAEFEUP) (TTS, NIJOBS, ENEI 2025), used by hundreds of students
-- 🏆 Best Implementation Award, ShiftAppens 2026 · 1st Place, PmatE National Mathematics Competition
-- 📍 Porto, Portugal · 📫 2409jmsousa@gmail.com
+---
 
-## ⭐ Featured projects
+**Recent work**
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Distributed Local-First Shopping List](https://github.com/jose-carlos-sousa/shopping_list_distributed_system) | Dynamo-inspired system with CRDTs, consistent hashing, gossip membership, hinted handoff and quorum reads/writes | Java, React |
-| Reverse Image Search | Semantic image search using embeddings, deployed on Google Cloud Run | Python, GCP |
-| Pool Ball Detection & Analysis | CV pipeline that detects, localizes and classifies all 16 pool balls (84% exact match) | Python, OpenCV |
-| [TTS: UPorto Schedule Scraper](https://github.com/jose-carlos-sousa/uporto-schedule-scrapper-upreview) | Scrapes course schedules from every UPorto faculty to feed the student timetable platform | Python |
-| [MiniTube](https://github.com/jose-carlos-sousa/MiniTube) | Clean, minimalist home for your YouTube downloads | TypeScript |
+- **INESC TEC, Research Intern (2026):** fine-tuned YOLOv8x for football broadcast analysis (0.88 mAP@0.5, 99.4% on players) and built the platform around it (React, Python, MongoDB, Docker, 40+ REST endpoints, LLM-generated match reports)
+- **Altice Labs, Intern (2024):** Go/React tool that manages JIRA projects across two instances, used across tens of repositories and thousands of issues
+- **NIAEFEUP, open source (2023 to now):** contributor to [TTS](https://github.com/NIAEFEUP/tts), NIJOBS and ENEI 2025, used by hundreds of students
 
-## 🛠️ Tech
+**Projects worth a look**
 
-**Languages:** Python · Java · Go · C/C++ · TypeScript/JavaScript · Haskell · Prolog  
-**Frameworks:** React · Next.js · Django · PyTorch · OpenCV  
-**Data & infra:** PostgreSQL · MongoDB · Docker · Terraform · AWS · GCP · Cloudflare  
-**Formal methods:** Dafny · TLA+
+- [**Distributed local-first shopping list**](https://github.com/jose-carlos-sousa/shopping_list_distributed_system): a Dynamo-style store with CRDTs, consistent hashing, gossip membership, hinted handoff and quorum reads/writes (Java, Next.js)
+- [**Yu-Gi-Oh! card search engine**](https://github.com/jose-carlos-sousa/PRI): Solr with hybrid lexical and semantic search, evaluated on labelled queries (Python, Next.js)
+- [**UPorto schedule scraper**](https://github.com/jose-carlos-sousa/uporto-schedule-scrapper-upreview): feeds the TTS timetable platform with schedules from every UPorto faculty (Python)
+
+**Core stack:** Python · Java · Go · TypeScript · React · PyTorch/OpenCV · Docker · AWS/GCP
+
+🏆 Best Implementation, ShiftAppens 2026 · 1st Place, PmatE National Mathematics Competition
