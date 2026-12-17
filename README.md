@@ -1,4 +1,4 @@
-### José Sousa · Software engineer in computer vision & distributed systems
+### José Sousa · Building software, AI and everything in between
 
 M.Sc. Computer Engineering student at FEUP (Porto) · 18.6/20 · **Open to software engineering internships and roles**  
 📫 2409jmsousa@gmail.com · 📍 Porto, Portugal
@@ -7,9 +7,9 @@ M.Sc. Computer Engineering student at FEUP (Porto) · 18.6/20 · **Open to softw
 
 **Recent work**
 
-- **INESC TEC, Research Intern (2026):** fine-tuned YOLOv8x for football broadcast analysis (0.88 mAP@0.5, 99.4% on players) and built the platform around it (React, Python, MongoDB, Docker, 40+ REST endpoints, LLM-generated match reports)
-- **Altice Labs, Intern (2024):** Go/React tool that manages JIRA projects across two instances, used across tens of repositories and thousands of issues
-- **NIAEFEUP, open source (2023 to now):** contributor to [TTS](https://github.com/NIAEFEUP/tts), NIJOBS and ENEI 2025, used by hundreds of students
+- **INESC TEC, Research Intern (2026):** fine-tuned YOLOv8x for football broadcast analysis (0.88 mAP@0.5, 99.4% on players) and built the platform around it: 40+ REST endpoints and LLM-generated match reports (React, Python, MongoDB, Docker)
+- **Altice Labs, Intern (2024):** built a Go/React tool that manages JIRA projects across two instances, used on tens of repositories and thousands of issues
+- **NIAEFEUP, open source (2023–present):** contributor to [TTS](https://github.com/NIAEFEUP/tts), NIJOBS and ENEI 2025, platforms used by hundreds of students
 
 **Projects worth a look**
 
