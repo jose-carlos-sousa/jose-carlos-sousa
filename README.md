@@ -1,6 +1,6 @@
 ### José Sousa · Building software and AI
 
-M.Sc. Computer Engineering student at FEUP (Porto) · 18.6/20  
+M.Sc. Computer Engineering student at FEUP (Porto)  
 📫 2409jmsousa@gmail.com · 📍 Porto, Portugal
 
 ---
