@@ -1,4 +1,4 @@
-### José Sousa · Building software, AI and everything in between
+### José Sousa · Building software and AI
 
 M.Sc. Computer Engineering student at FEUP (Porto) · 18.6/20 · **Open to software engineering internships and roles**  
 📫 2409jmsousa@gmail.com · 📍 Porto, Portugal
@@ -17,6 +17,6 @@ M.Sc. Computer Engineering student at FEUP (Porto) · 18.6/20 · **Open to softw
 - [**Yu-Gi-Oh! card search engine**](https://github.com/jose-carlos-sousa/PRI): Solr with hybrid lexical and semantic search, evaluated on labelled queries (Python, Next.js)
 - [**UPorto schedule scraper**](https://github.com/jose-carlos-sousa/uporto-schedule-scrapper-upreview): feeds the TTS timetable platform with schedules from every UPorto faculty (Python)
 
-**Core stack:** Python · Java · Go · TypeScript · React · PyTorch/OpenCV · Docker · AWS/GCP
+**Core stack:** Python · Java · Go · TypeScript · React · PyTorch/OpenCV · Docker · AWS/GCP · Claude Code · OpenCode
 
 🏆 Best Implementation, ShiftAppens 2026 · 1st Place, PmatE National Mathematics Competition
